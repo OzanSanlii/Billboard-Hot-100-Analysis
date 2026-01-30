@@ -62,8 +62,8 @@ Proje, statik grafikler yerine kullanıcının keşfedebileceği **Plotly** graf
 **Ozan Şanlı**
 
 - Data & Information Engineering M.Sc. Student @ Hacettepe University
-- [LinkedIn Profilim](LINKEDIN_ADRESINI_BURAYA_YAZ)
-- [Email](mailto:EMAIL_ADRESINI_BURAYA_YAZ)
+- [LinkedIn Profilim](www.linkedin.com/in/ozan-sanli)
+- [Email](mailto:ozann.sanli@gmail.com)
 
 ---
 
