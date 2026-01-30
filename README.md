@@ -1,5 +1,7 @@
 # 🎵 Billboard Hot 100: Küresel Müzik Trendlerinin Görsel Analizi (1958-2025)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/OzanSanlii/Billboard-Hot-100-Analysis/blob/main/Ozan_Sanli_Analysis.ipynb)
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Plotly](https://img.shields.io/badge/Visualization-Plotly-green)
 ![Pandas](https://img.shields.io/badge/Data-Pandas-orange)
@@ -10,7 +12,7 @@ Bu proje, 1958'den 2025'e kadar **Billboard Hot 100** listesinde 1 numaraya yük
 
 Müzik sadece bir sanat değil, toplumsal değişimlerin de aynasıdır. Bu çalışma, 67 yıllık veriyi kullanarak müzik türlerinin evrimini, sanatçıların küresel dağılımını ve şarkıların akustik özelliklerinin (BPM, Dans Edilebilirlik vb.) zaman içindeki değişimini **interaktif görsellerle** ortaya koymaktadır.
 
-*Bu çalışma Hacettepe Üniversitesi Veri ve Bilgi Mühendisliği Yüksek Lisans programı kapsamında geliştirilmiştir.*
+_Bu çalışma Hacettepe Üniversitesi Veri ve Bilgi Mühendisliği Yüksek Lisans programı kapsamında geliştirilmiştir._
 
 ## 📊 Temel Analizler ve İçgörüler
 
@@ -22,20 +24,22 @@ Proje kapsamında aşağıdaki temel sorulara veri odaklı yanıtlar aranmışt�
 
 ## 🛠️ Kullanılan Teknolojiler
 
-* **Veri İşleme:** Python, Pandas, NumPy
-* **Veri Görselleştirme:** Plotly (Express & Graph Objects) - *İnteraktif grafikler için*
-* **Veri Kaynağı:** Billboard Hot 100 Number Ones Database
+- **Veri İşleme:** Python, Pandas, NumPy
+- **Veri Görselleştirme:** Plotly (Express & Graph Objects) - _İnteraktif grafikler için_
+- **Veri Kaynağı:** Billboard Hot 100 Number Ones Database
 
 ## 🚀 Kurulum ve Kullanım
 
 Bu projeyi kendi bilgisayarınızda çalıştırmak için:
 
 1.  Repoyu klonlayın:
+
     ```bash
     git clone [https://github.com/KULLANICI_ADIN/Billboard-Hot-100-Analysis.git](https://github.com/KULLANICI_ADIN/Billboard-Hot-100-Analysis.git)
     ```
 
 2.  Gerekli kütüphaneleri yükleyin:
+
     ```bash
     pip install -r requirements.txt
     ```
@@ -48,16 +52,19 @@ Bu projeyi kendi bilgisayarınızda çalıştırmak için:
 ## 📈 Örnek Görselleştirme
 
 Proje, statik grafikler yerine kullanıcının keşfedebileceği **Plotly** grafikleri içermektedir.
-* *Yıllara Göre Tür Dağılımı (Stacked Bar Chart)*
-* *Dünya Müzik Haritası (Choropleth Map)*
-* *Müzikal Özelliklerin Korelasyonu (Scatter Matrix)*
+
+- _Yıllara Göre Tür Dağılımı (Stacked Bar Chart)_
+- _Dünya Müzik Haritası (Choropleth Map)_
+- _Müzikal Özelliklerin Korelasyonu (Scatter Matrix)_
 
 ## 👨‍💻 Yazar
 
 **Ozan Şanlı**
-* Data & Information Engineering M.Sc. Student @ Hacettepe University
-* [LinkedIn Profilim](LINKEDIN_ADRESINI_BURAYA_YAZ)
-* [Email](mailto:EMAIL_ADRESINI_BURAYA_YAZ)
+
+- Data & Information Engineering M.Sc. Student @ Hacettepe University
+- [LinkedIn Profilim](LINKEDIN_ADRESINI_BURAYA_YAZ)
+- [Email](mailto:EMAIL_ADRESINI_BURAYA_YAZ)
 
 ---
-*Bu proje açık kaynaklıdır ve eğitim amaçlı geliştirilmiştir.*
+
+_Bu proje açık kaynaklıdır ve eğitim amaçlı geliştirilmiştir._
